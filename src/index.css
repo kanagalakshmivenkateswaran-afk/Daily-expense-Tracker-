@@ -1,0 +1,67 @@
+:root {
+  /* Color tokens */
+  --ink: #14171F;
+  --ink-soft: #1C2029;
+  --parchment: #FBF8F2;
+  --parchment-dim: #F2EDE2;
+  --line: #E4DCC8;
+  --line-dark: #2A2F3B;
+  --slate: #3D3F47;
+  --slate-soft: #6B6D76;
+  --income: #4F8F6B;
+  --income-soft: #E7F1EA;
+  --expense: #C1654F;
+  --expense-soft: #F7E8E3;
+  --gold: #D4A24C;
+  --gold-soft: #F7EDD9;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--ink);
+  font-family: var(--font-body);
+  color: var(--slate);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input, select {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
